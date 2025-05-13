@@ -1,2 +1,3 @@
 # 바로가기
-- [GitHub 저장소](https://github.com/vitaZ-dev/online-auction)
+- [Online-auction GitHub](https://github.com/vitaZ-dev/online-auction)
+- [GitHub 소개](https://github.com/vitaZ-dev)
